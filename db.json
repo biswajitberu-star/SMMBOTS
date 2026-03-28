@@ -1,0 +1,15 @@
+{
+  "6669598781": {
+    "balance": 20.0,
+    "orders": [],
+    "history": [
+      "+\u20b920 deposit",
+      "-\u20b91.6497 Order placed",
+      "+\u20b91.6497 Refund due to API failure",
+      "-\u20b910 Order placed",
+      "+\u20b910 Refund due to API failure"
+    ],
+    "ref": null,
+    "ref_earn": 0
+  }
+}
